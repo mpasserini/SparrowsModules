@@ -186,7 +186,7 @@ struct Clockode : Module {
 			else {
 				// Internal clock
 				float clockPitch = params[TEMPO_PARAM].getValue() + inputs[TEMPO_INPUT].getVoltage();
-				float clockFreq = dsp::exp2_taylor5(clockPitch);
+				float clockFreq = 4.f * dsp::exp2_taylor5(clockPitch);
 				period = 1.f / clockFreq;
 				phase += clockFreq * args.sampleTime;
 				if (phase >= 1.f) {
