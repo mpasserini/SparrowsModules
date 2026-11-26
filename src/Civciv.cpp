@@ -1,5 +1,9 @@
 #include "plugin.hpp"
 
+struct CivcivPitchQuantity : ParamQuantity {
+	std::string getDisplayValueString() override;
+};
+
 
 struct Civciv : Module {
 	enum ParamIds {
@@ -63,7 +67,7 @@ struct Civciv : Module {
 		paramQuantities[NSTEPS_PARAM]->snapEnabled = true;
 		
 		for (int i = 0; i < 16; i++) {
-			configParam(CV_PARAMS + i, 0.f, 1.f, 0.5f, string::f("Fine pitch step %d", i + 1), " V");
+			configParam<CivcivPitchQuantity>(CV_PARAMS + i, 0.f, 1.f, 0.5f, string::f("Fine pitch step %d", i + 1));
 			configSwitch(OCT_PARAMS + i, 0.f, 2.f, 0.f, string::f("Octave step %d", i + 1), {"+0 V", "+1 V", "+2 V"});
 			configButton(SLIDE_PARAMS + i, string::f("Slide step %d", i + 1));
 		}
@@ -233,6 +237,25 @@ struct Civciv : Module {
 		}
 	}
 };
+
+std::string CivcivPitchQuantity::getDisplayValueString() {
+	Civciv* civciv = dynamic_cast<Civciv*>(module);
+	if (!civciv)
+		return ParamQuantity::getDisplayValueString();
+
+	int step = paramId - Civciv::CV_PARAMS;
+	int quantization = (int) std::round(civciv->params[Civciv::QUANT_PARAM].getValue());
+	int octave = clamp((int) std::round(civciv->params[Civciv::OCT_PARAMS + step].getValue()), 0, 2);
+	float fine = getValue();
+	if (quantization == 1)
+		return string::f("1/1 (%.3f V)", (float) octave);
+	if (quantization > 1) {
+		int note = (int) std::round(fine * (quantization - 1));
+		float voltage = (float) octave + (float) note / (quantization - 1);
+		return string::f("%d/%d (%.3f V)", note + 1, quantization, voltage);
+	}
+	return string::f("%.3f V (unquantized)", fine + (float) octave);
+}
 
 
 
