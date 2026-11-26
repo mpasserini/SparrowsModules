@@ -63,7 +63,7 @@ struct Clockode : Module {
 		paramQuantities[TRIG_PARAM]->snapEnabled = true;
 		
 		for (int i = 0; i < 16; i++) {
-			configParam(CV_PARAMS + i, -10.f, 10.f, 0.f, string::f("CV %d step %d", i + 1), " V");
+			configParam(CV_PARAMS + i, -10.f, 10.f, 0.f, string::f("CV %d step %d", i + 1), "%", 10.f, 5.f);
 		}
 		
 		for (int i = 0; i < 16; i++) {
