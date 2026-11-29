@@ -18,6 +18,10 @@ A 16-step **CV sequencer** for pitches, with per-step octave switches, quantizat
 ### Triggo
 A compact 16-step **trigger sequencer**. Click in a pattern, set the number of steps, and it fires triggers on the active steps — a simple and fast way to program percussion or rhythmic accents.
 
+### Frisbee
+
+A 16-step trigger sequencer with internal variable clock. The 16 step knobs indicate the time each step takes (0 to 2sec). The sequence can be started or looped.
+
 ## Building and installing
 
 This plugin uses the standard VCV Rack plugin build system. From the root of this repository, run:
