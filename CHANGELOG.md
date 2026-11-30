@@ -2,7 +2,9 @@
 
 All notable changes to this project are documented here. Releases correspond to Git tags where available.
 
-## Unreleased
+## [v2.2.0](../../tree/v2.2.0)
+
+Plugin version: **2.2.0**
 
 - Added **Gatto2**, a 16-step gate sequencer with fixed gate lengths from 0 to 2 seconds per step.
   - Added clock, run, reset, step-count, gate, and end-of-cycle controls.
