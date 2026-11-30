@@ -8,9 +8,9 @@
   "authorEmail": "marco.passerini@gmail.com",
   "pluginUrl": "https://github.com/mpasserini/SparrowsModules",
   "authorUrl": "https://github.com/mpasserini",
-  "manualUrl": "https://github.com/mpasserini/SparrowsModules",
+  "manualUrl": "https://github.com/mpasserini/SparrowsModules/MANUAL.md",
   "sourceUrl": "https://github.com/mpasserini/SparrowsModules",
-  "changelogUrl": "https://github.com/mpasserini/SparrowsModules",
+  "changelogUrl": "https://github.com/mpasserini/SparrowsModules/CHANGELOG.md",
   "minRackVersion": "2.4.0",
   "modules": [
     {

@@ -1,10 +1,10 @@
-# Sparrows — VCV Rack Modules
+# Sparrows plugins — VCV Rack Modules
 
-**Sparrows** is a collection of free, open-source modules for [VCV Rack](https://vcvrack.com), built around a family of compact step sequencers.
+**Sparrows plugins** is a collection of free, open-source modules for [VCV Rack](https://vcvrack.com), built around a family of compact step sequencers.
 
 Requires VCV Rack v2.4.0 or later.
 
-## Modules
+## Modules description
 
 ### Clockode
 A 16-step **clock source with shiftable step timing**. It generates its own clock (adjustable Tempo) or can be driven by an external clock, and outputs a trigger for each of the 16 steps. Step count is also CV-controllable.
@@ -21,6 +21,9 @@ A compact 16-step **trigger sequencer**. Click in a pattern, set the number of s
 ### Frisbee
 
 A 16-step trigger sequencer with internal variable clock. The 16 step knobs indicate the time each step takes (0 to 2sec). The sequence can be started or looped.
+
+## User manual
+For detailed controls, signal connections, see the **[Sparrows plugins User Manual](MANUAL.md)**.
 
 ## Building and installing
 
@@ -59,4 +62,4 @@ This plugin is licensed under the [GPL-3.0-or-later](LICENSE.md).
 See [CHANGELOG.md](CHANGELOG.md) for release history and recent changes.
 
 ## Screenshot
-![description](modules.png)
+![description](images/modules.png)
