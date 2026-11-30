@@ -4,6 +4,11 @@ All notable changes to this project are documented here. Releases correspond to 
 
 ## Unreleased
 
+- Added **Gatto2**, a 16-step gate sequencer with fixed gate lengths from 0 to 2 seconds per step.
+  - Added clock, run, reset, step-count, gate, and end-of-cycle controls.
+  - Added rotate-left and rotate-right context-menu actions.
+  - Documented Gatto2 and added module artwork and a panel variant.
+- Updated the Civciv fine-pitch default to 0 V.
 - Refreshed module descriptions in the README.
 - Updated the project screenshot.
 
