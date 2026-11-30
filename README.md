@@ -10,7 +10,10 @@ Requires VCV Rack v2.4.0 or later.
 A 16-step **clock source with shiftable step timing**. It generates its own clock (adjustable Tempo) or can be driven by an external clock, and outputs a trigger for each of the 16 steps. Step count is also CV-controllable.
 
 ### Gatto
-A 16-step **gate sequencer** with variable step length. Each step has a trimmer to set its gate duration (0–100%), so you can go from tight ticks to overlapping legato gates. Gate output drives envelopes, or anything else that reacts to gates.
+A 16-step **gate sequencer** with variable step length. Each step has a trimmer to set its gate duration (0–100% of the previous clock period), so you can go from tight ticks to overlapping legato gates. Gate output drives envelopes, or anything else that reacts to gates.
+
+### Gatto2
+A 16-step **gate sequencer** with variable step length. Unlike Gatto, each step trimmer sets an absolute gate duration from 0 to 2 seconds, independent of the incoming clock period. Gate output drives envelopes, or anything else that reacts to gates.
 
 ### Civciv
 A 16-step **CV sequencer** for pitches, with per-step octave switches, quantization to semitones or microtonal scales (adjustable quantization setting), and a Slide (portamento) control with adjustable slide time. Outputs a CV signal.

@@ -10,7 +10,8 @@ void init(Plugin* p) {
 	p->addModel(modelGatto);
 	p->addModel(modelCivciv);
 	p->addModel(modelTriggo);
-        p->addModel(modelFrisbee);
+    p->addModel(modelFrisbee);
+	p->addModel(modelGatto2);
 }
 
 

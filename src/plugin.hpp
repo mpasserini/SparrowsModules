@@ -11,6 +11,7 @@ extern Model* modelGatto;
 extern Model* modelCivciv;
 extern Model* modelTriggo;
 extern Model* modelFrisbee;
+extern Model* modelGatto2;
 
 struct DigitalDisplay : Widget {
 	std::string fontPath;

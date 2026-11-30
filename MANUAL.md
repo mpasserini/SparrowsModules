@@ -64,6 +64,36 @@ Gatto converts a clock stream into a 16-step gate pattern. Every step can have a
 
 Gatto opens the gate for the set fraction of the previous clock interval. With a regular external clock, the gate length is therefore stable. A value of 0% creates no gate.
 
+## Gatto2
+
+![description](images/gatto2.png)
+
+Gatto2 converts a clock stream into a 16-step gate pattern. It works like Gatto, but each step sets an absolute gate duration from 0 to 2 seconds instead of a percentage of the clock period.
+
+### Controls and inputs
+
+- **Steps:** Selects 1–16 active positions.
+- **Steps input:** CV control for the active step count.
+- **Clock:** Manual clock advance, or a useful trigger check while working in a patch.
+- **Clock input:** External clock source.
+- **Run input:** Rising edge toggles Run.
+- **Reset input:** Rising edge restarts at step 1.
+- **Gate-length trimmers:** Set each step from 0 to 2 seconds.
+- **Gate output:** 10 V gate for the active step duration.
+- **EOC output:** 10 V, 1 ms pulse when the pattern wraps.
+
+### Typical use
+
+1. Connect a master clock to Clock.
+2. Set Steps to the desired cycle length.
+3. Set each step trimmer to the required gate duration in seconds.
+4. Connect Gate to an envelope generator or the gate input of a voice.
+5. Connect EOC to a downstream reset or pattern trigger if another sequencer should start on the next cycle.
+
+Gatto2 opens the gate for the configured duration regardless of the incoming clock period. If the next clock arrives before the gate expires, the new step replaces the remaining gate time. A value of 0 seconds creates no gate.
+
+Use Gatto for gate lengths relative to the clock tempo; use Gatto2 for fixed gate lengths in seconds.
+
 ## Civciv
 
 ![description](images/civciv.png)
