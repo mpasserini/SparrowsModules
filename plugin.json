@@ -6,11 +6,11 @@
   "brand": "Sparrows",
   "author": "Marco Passerini",
   "authorEmail": "marco.passerini@gmail.com",
-  "pluginUrl": "https://github.com/mpasserini/SparrowsModules",
+  "pluginUrl": "https://github.com/mpasserini/SparrowsModules/blob/main/README.md",
   "authorUrl": "https://github.com/mpasserini",
-  "manualUrl": "https://github.com/mpasserini/SparrowsModules/MANUAL.md",
+  "manualUrl": "https://github.com/mpasserini/SparrowsModules/blob/main/MANUAL.md",
   "sourceUrl": "https://github.com/mpasserini/SparrowsModules",
-  "changelogUrl": "https://github.com/mpasserini/SparrowsModules/CHANGELOG.md",
+  "changelogUrl": "https://github.com/mpasserini/SparrowsModules/blob/main/CHANGELOG.md",
   "minRackVersion": "2.4.0",
   "modules": [
     {
