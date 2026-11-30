@@ -54,7 +54,8 @@ See [CHANGELOG.md](CHANGELOG.md) for release history and recent changes.
 
 If you enjoy these modules, please consider supporting the author with a donation:
 
-👉 [paypal.me/mp4ss](https://paypal.me/mp4ss)
+<a href="https://paypal.me/mp4ss" target="_donate"><img src="https://www.paypalobjects.com/en_AU/i/btn/btn_donateCC_LG.gif" border="0" alt="Donate with PayPal"/></a>
+
 
 ## Author
 
