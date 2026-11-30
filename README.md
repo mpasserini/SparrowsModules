@@ -43,9 +43,12 @@ This will:
 
 For more details, see the [official plugin build instructions](https://vcvrack.com/manual/Building#Building-Rack-plugins).
 
-## Author
+## Changelog
 
-Created by [Marco Passerini](https://github.com/mpasserini).
+See [CHANGELOG.md](CHANGELOG.md) for release history and recent changes.
+
+## Screenshot
+![description](images/modules.png)
 
 ## Donations
 
@@ -53,13 +56,12 @@ If you enjoy these modules, please consider supporting the author with a donatio
 
 👉 [paypal.me/mp4ss](https://paypal.me/mp4ss)
 
+## Author
+
+Created by [Marco Passerini](https://github.com/mpasserini).
+
 ## License
 
 This plugin is licensed under the [GPL-3.0-or-later](LICENSE.md).
 
-## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md) for release history and recent changes.
-
-## Screenshot
-![description](images/modules.png)
