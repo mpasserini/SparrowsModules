@@ -67,7 +67,7 @@ struct Civciv : Module {
 		paramQuantities[NSTEPS_PARAM]->snapEnabled = true;
 		
 		for (int i = 0; i < 16; i++) {
-			configParam<CivcivPitchQuantity>(CV_PARAMS + i, 0.f, 1.f, 0.5f, string::f("Fine pitch step %d", i + 1));
+			configParam<CivcivPitchQuantity>(CV_PARAMS + i, 0.f, 1.f, 0.f, string::f("Fine pitch step %d", i + 1));
 			configSwitch(OCT_PARAMS + i, 0.f, 2.f, 0.f, string::f("Octave step %d", i + 1), {"+0 V", "+1 V", "+2 V"});
 			configButton(SLIDE_PARAMS + i, string::f("Slide step %d", i + 1));
 		}
