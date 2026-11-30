@@ -54,5 +54,9 @@ If you enjoy these modules, please consider supporting the author with a donatio
 
 This plugin is licensed under the [GPL-3.0-or-later](LICENSE.md).
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for release history and recent changes.
+
 ## Screenshot
 ![description](modules.png)
